@@ -2931,3 +2931,10 @@ img {
 
     transition: color 100ms linear, filter 100ms linear;
 }
+
+.shortcut {
+  font-family: 'VIC-SemiBold', -apple-system, sans-serif;
+  font-size: 18px;
+  margin-left: 24px;
+  margin-bottom: 20px;
+}
