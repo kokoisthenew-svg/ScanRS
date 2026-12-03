@@ -963,13 +963,6 @@ h3 {
   width: 100%;
 }
 
-.nav-bubble {
-  position: absolute;
-  background: #EDF2F3;
-  border-radius: 999px;
-  pointer-events: none;
-  z-index: 0;
-}
 
 #homepage .nav a {
   text-decoration: none;
