@@ -6,8 +6,8 @@
 
 
 html, body {
-  height: 844px;
-  width: 390px;
+  height: 874px;
+  width: 402px;
   max-width: 100vw;
   overflow: hidden;
   overscroll-behavior: none;
@@ -33,7 +33,7 @@ html, body {
   display: flex;
   flex-direction: column;
   height: 100%;
-  max-height: 844px;
+  max-height: 874px;
   overflow: hidden;
 }
 
@@ -136,12 +136,12 @@ body {
 }
 
 .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #fff;
-  max-height: 844px;
+  max-height: 874px;
   overflow-x: hidden;
   overflow-y: auto; /* was implicit via the overflow-x quirk; made explicit for consistent iOS/PWA behavior */
 }
@@ -841,12 +841,12 @@ h3 {
 
 /* PHONE CONTAINER */
 #homepage .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; /* important for absolute positioning */
   overflow-x: hidden;
 }
@@ -936,7 +936,7 @@ h3 {
 
 #homepage .licence-btn {
   width: calc(100% - 32px);
-  max-width: 390px;
+  max-width: 402px;
   height: auto; /* keep this ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â never change it */
   border-radius: 5px;
   box-shadow: 0 25px 50px rgba(0,0,0,0.2);
@@ -1180,8 +1180,8 @@ h3 {
   padding: 14px;                
   box-shadow: 0 2px 4px rgba(0,0,0,0.06); 
   gap: 8px;                     
-  width: 342px;
-  max-width: 342px;             
+  width: calc(402px - 48px);
+  max-width: calc(402px - 48px);            
   margin-bottom: 14px; 
   height: 112px;         
   box-sizing: border-box;
@@ -1289,8 +1289,8 @@ h3 {
   padding: 14px;                
   box-shadow: 0 2px 4px rgba(0,0,0,0.06); 
   gap: 8px;                     
-  width: 342px;
-  max-width: 342px;
+  width: calc(402px - 48px);
+  max-width: calc(402px - 48px);
   height: 112px;             
   margin-bottom: 14px;          
   box-sizing: border-box;
@@ -1343,12 +1343,12 @@ h3 {
 /* LICENCE LANDING SCREENS - FIXED SCROLL COMPRESSION */
 /* LICENCE LANDING INTERFACE LAYOUTS - CORRECTED FIXED HEADER TRACKING */
 #licence-landing .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; 
   overflow: hidden;
   
@@ -1377,7 +1377,7 @@ h3 {
   display: block;
   
   /* FIXED VIEWPORT LAYER: Locks scroll box boundaries exactly between header and footer bar */
-  height: calc(844px - 140px - 100px); 
+  height: calc(874px - 140px - 100px); 
   
   overflow-y: scroll !important;
   -webkit-overflow-scrolling: touch !important;
@@ -1618,12 +1618,12 @@ h3 {
 
     /* phone frame */
     #demerit .app {
-      max-width: 390px;
+      max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #fff;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; /* important for absolute positioning */
   overflow-x: hidden;
     }
@@ -1739,12 +1739,12 @@ h3 {
 
      /* VEHICLES SCREENS - PERFECT FIXED SCROLL FIX */
 #vehicles .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; 
   overflow: hidden;
   
@@ -1777,7 +1777,7 @@ h3 {
   display: block;
   
   /* FIXED VIEWPORT WINDOW: Prevents container from stretching past the 100px bottom navbar */
-  height: calc(844px - 140px - 100px);
+  height: calc(874px - 140px - 100px);
   
   overflow-y: scroll !important;
   -webkit-overflow-scrolling: touch !important;
@@ -1899,12 +1899,12 @@ h3 {
     }
 
     #vehicles .app {
-      max-width: 390px;
+      max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
       padding-top: 10px;
   position: relative; /* important for absolute positioning */
   overflow-x: hidden;
@@ -1989,12 +1989,12 @@ h3 {
     /* PAYMENT PAGE - STYLED TO MATCH PROFILE SCROLLING */
 /* PAYMENT PAGE - COMPLETE SAFARI ENGINE FIX */
 #payment .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; 
   overflow: hidden;
   
@@ -2099,12 +2099,12 @@ h3 {
 
 
      * #profile .app {
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
   background: #eef3f6;
-  max-height: 844px;
+  max-height: 874px;
   position: relative; 
   overflow: hidden;
   display: flex;
@@ -2252,11 +2252,11 @@ h3 {
 
    #qr .app {
   overflow-x: hidden;
-  max-width: 390px;
+  max-width: 402px;
   width: 100%;
-  height: 844px;
+  height: 874px;
   margin: 0 auto;
-  max-height: 844px;
+  max-height: 874px;
   background: #FFFFFF;
   margin-top: 0; /* Changed from 40px/negative values */
   padding-top: env(safe-area-inset-top); /* Clear status bar area */
@@ -2439,7 +2439,7 @@ img {
 
 .bar-shadow {
   width: 100%;
-  max-width: 390px;
+  max-width: 402px;
   height: 8px;
   background: linear-gradient(to top, #D7D7D7, #FFFFFF);
   margin: 0 auto;
@@ -2448,7 +2448,7 @@ img {
 
 .colour-bar {
   width: 100%;
-  max-width: 390px;
+  max-width: 402px;
   min-height: 70px;
   height: auto;
   background-color: #FFD33E;
